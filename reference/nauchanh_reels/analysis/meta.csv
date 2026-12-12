@@ -1,0 +1,100 @@
+﻿stt,file,views,width,height,fps,duration,bitrate_kbps,vcodec,acodec,loudness_lufs,clips,transitions,clip_durations,raw_cuts,tags
+1,001_973364302324245.mp4,"5,9K",1080,1920,30.0,15.4,7989,h264,aac,-14.1,2,1,2.7 12.7,2.73,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+2,002_1679355167164593.mp4,14K,1080,1920,30.0,18.4,6621,h264,aac,-14.1,1,0,18.4,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+3,003_1684512696396521.mp4,"5,5K",1080,1920,30.0,19.34,5177,h264,aac,-14.1,2,1,5.6 13.3,5.60 6.07,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+4,004_1468308272176518.mp4,93K,1080,1920,30.0,21.11,6363,h264,aac,-14.0,2,1,7.2 12.6,7.23 7.67 8.10 8.50,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+5,005_1156522600356077.mp4,28K,1080,1920,30.0,19.67,7153,h264,aac,-14.1,2,2,8.0 11.6,7.97 19.60,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+6,006_1516403903675505.mp4,6K,1080,1920,30.0,17.1,7099,h264,aac,-14.1,2,2,3.8 13.3,0.03 3.80,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+7,007_1162038033213695.mp4,12K,1080,1920,30.0,20.25,9040,h264,aac,-14.1,2,1,5.3 14.9,5.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+8,008_973344458935879.mp4,"9,5K",1080,1920,30.0,16.93,6251,h264,aac,-14.0,2,1,3.7 13.2,3.70,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+9,009_1459371083020100.mp4,"5,5K",1080,1920,30.0,20.8,5380,h264,aac,-14.0,2,1,7.1 13.3,7.13 7.53,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+10,010_1127086370204479.mp4,"9,4K",1080,1920,30.0,20.01,8434,h264,aac,-14.1,1,0,20.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+11,011_1878278863596276.mp4,"8,4K",1080,1920,30.0,15.21,10848,h264,aac,-14.1,3,2,5.3 2.8 6.2,5.30 5.73 6.17 8.97 9.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+12,012_949925154718705.mp4,"8,3K",1080,1920,30.0,19.22,7402,h264,aac,-14.1,2,1,13.2 6.0,13.23,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+13,013_2141373616485700.mp4,"4,7K",1080,1920,30.0,25.24,8045,h264,aac,-14.1,3,2,7.5 3.1 14.7,7.50 10.57,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+14,014_2228777724351395.mp4,"5,8K",1080,1920,30.0,29.7,9223,h264,aac,-14.1,2,1,13.1 16.6,13.10,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+15,015_2273253486557401.mp4,"6,1K",1080,1920,30.0,16.7,7929,h264,aac,-14.1,2,2,2.8 13.9,0.03 2.80,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+16,016_1698114335376111.mp4,"3,9K",1080,1920,30.0,18.7,7574,h264,aac,-14.1,1,0,18.7,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+17,017_1755654385521764.mp4,"3,5K",1080,1920,30.0,30.14,6918,h264,aac,-14.1,2,1,17.1 13.0,17.13,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+18,018_29037336209251162.mp4,"8,4K",1080,1920,30.0,21.27,7089,h264,aac,-14.1,1,0,21.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+19,019_2170361857173087.mp4,10K,1080,1920,30.0,18.6,5183,h264,aac,-14.0,1,0,18.6,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+20,020_1020011190425713.mp4,"6,5K",1080,1920,30.0,27.73,5537,h264,aac,-14.1,1,0,27.7,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+21,021_2774052659676038.mp4,"3,6K",1080,1920,30.0,28.27,7328,h264,aac,-14.1,1,0,28.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+22,022_2169417003666418.mp4,"7,5K",1080,1920,30.0,17.44,10213,h264,aac,-14.1,2,1,7.8 9.2,7.83 8.20,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+23,023_4734235260143562.mp4,76K,1080,1920,30.0,20.03,10459,h264,aac,-14.1,2,2,7.3 12.7,0.03 7.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+24,024_1883530563000800.mp4,"3,9K",1080,1920,30.0,25.24,5216,h264,aac,-14.1,3,2,7.5 3.1 14.3,7.50 10.57 10.93,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+25,025_1822452121995152.mp4,"5,5K",720,1280,24.0,19.5,5575,h264,aac,-14.1,5,4,4.2 1.1 1.2 10.4 1.8,4.17 4.25 4.79 5.88 7.08 7.25 7.29 17.71 17.75,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+26,026_1471999072665417.mp4,"6,9K",1080,1918,30.0,20.13,5124,h264,aac,-14.1,2,1,7.5 12.7,7.47,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+27,027_1744727929927467.mp4,"5,9K",1080,1920,30.0,22.47,4893,h264,aac,-14.0,2,1,8.7 13.8,8.67,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+28,028_1147444994843944.mp4,10K,1080,1920,30.0,20.07,3488,h264,aac,-14.1,1,0,20.1,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+29,029_1440994001555928.mp4,"4,4K",1440,2560,24.0,18.88,16547,h264,aac,-14.1,5,5,4.7 7.7 2.9 1.1 1.9,0.12 4.79 12.50 12.58 12.67 12.71 15.58 15.71 16.83 17.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+30,030_1713291206811843.mp4,"7,9K",1080,1920,30.0,21.71,6310,h264,aac,-14.1,2,1,8.4 12.5,8.40 8.57 8.73 9.00 9.20,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+31,031_905394609232378.mp4,"9,7K",1080,1920,30.0,29.3,4856,h264,aac,-14.0,3,2,12.8 4.2 12.3,12.77 16.97,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+32,032_3673975922778694.mp4,16K,1080,1920,30.0,16.03,3551,h264,aac,-14.1,1,0,16.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+33,033_1174798661643125.mp4,10K,1080,1920,30.0,23.03,8135,h264,aac,-14.1,2,1,7.2 15.8,7.20,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+34,034_1149747620808576.mp4,12K,1080,1920,30.0,29.27,5387,h264,aac,-14.1,1,0,29.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+35,035_1445267613684975.mp4,16K,1440,2560,30.0,28.73,11837,h264,aac,-14.1,2,2,15.9 12.5,15.87 28.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+36,036_2554158968391971.mp4,12K,1080,1920,30.0,18.67,5629,h264,aac,-14.1,2,1,6.5 12.2,6.50,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+37,037_3656762494493068.mp4,13K,1080,1920,30.0,16.8,6866,h264,aac,-14.0,2,1,2.5 13.9,2.47 2.87,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+38,038_2414513599355393.mp4,13K,1080,1920,30.0,20.03,5747,h264,aac,-14.1,2,2,7.3 12.7,0.03 7.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+39,039_1435765171507818.mp4,13K,1080,1918,30.0,22.0,5115,h264,aac,-14.1,2,1,9.9 10.4,9.93 10.33 10.80 11.20 11.63,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+40,040_1130299749577051.mp4,21K,1080,1920,30.0,17.39,7135,h264,aac,-14.1,2,1,2.5 13.6,2.47 2.93 3.13 3.37 3.77,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+41,041_40606420952278338.mp4,11K,1080,1920,30.0,24.27,6249,h264,aac,-14.1,2,1,7.5 15.9,7.47 7.93 8.40,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+42,042_2530252054153936.mp4,60K,1080,1920,30.0,23.53,5301,h264,aac,-14.1,2,1,10.0 13.6,9.97,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+43,043_2308889203299893.mp4,"8,8K",1080,1920,30.0,19.64,6651,h264,aac,-14.1,1,0,19.6,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+44,044_2050111006377809.mp4,10K,1080,1920,30.0,19.2,3228,h264,aac,-14.1,2,1,4.9 14.3,4.90,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+45,045_1645296507034012.mp4,14K,1080,1920,30.0,20.9,6166,h264,aac,-14.0,3,2,4.3 0.9 15.3,4.30 5.17 5.43 5.60,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+46,046_28721173044242287.mp4,17K,1080,1920,30.0,20.47,5490,h264,aac,-14.1,2,1,4.4 16.1,4.40,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+47,047_2196536711266267.mp4,11K,1080,1920,30.0,20.03,3782,h264,aac,-14.1,1,0,20.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+48,048_908308478917555.mp4,15K,1080,1920,30.0,25.61,6222,h264,aac,-14.1,1,0,25.6,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+49,049_1128190186257763.mp4,17K,1080,1920,30.0,28.88,4405,h264,aac,-14.1,1,0,28.9,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+50,050_2921316498250526.mp4,116K,1080,1920,30.0,28.87,5462,h264,aac,-14.0,2,1,2.6 26.3,2.60,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+51,051_1388933559988824.mp4,10K,1440,2560,24.0,20.02,15315,h264,aac,-14.3,2,1,14.4 5.6,14.38,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+52,052_891097450663450.mp4,23K,1080,1920,30.0,28.13,4852,h264,aac,-14.0,2,1,14.6 13.1,14.57 15.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+53,053_1083010294733881.mp4,"9,2K",1080,1918,30.0,30.0,4893,h264,aac,-14.1,1,0,30.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+54,054_2138176730906480.mp4,10K,1080,1920,30.0,23.3,4902,h264,aac,-14.1,1,0,23.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+55,055_1021427627634693.mp4,13K,1080,1920,30.0,20.3,6162,h264,aac,-14.0,2,1,7.7 12.6,7.67,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+56,056_3428757873988016.mp4,77K,1080,1920,30.0,22.17,5557,h264,aac,-14.1,1,0,22.2,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+57,057_39303882665922462.mp4,107K,1080,1920,30.0,16.93,3871,h264,aac,-14.1,1,0,16.9,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+58,058_958785000172440.mp4,64K,1080,1920,30.0,14.23,6974,h264,aac,-14.0,1,0,14.2,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+59,059_1110889174680252.mp4,128K,1080,1920,30.0,17.2,6191,h264,aac,-14.1,2,1,6.0 11.2,6.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+60,060_1737892850647529.mp4,43K,1080,1920,30.0,20.32,5940,h264,aac,-14.1,3,3,5.3 1.7 12.9,5.27 6.93 19.87,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+61,061_1121545590843868.mp4,18K,1080,1920,30.0,21.2,5319,h264,aac,-14.1,3,2,5.6 1.2 14.3,5.63 6.87,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+62,062_1118119204093164.mp4,144K,1080,1920,30.0,27.33,6079,h264,aac,-14.0,1,0,27.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+63,063_1636226147885035.mp4,90K,1440,2560,30.0,21.27,7596,h264,aac,-14.1,1,0,21.3,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+64,064_947013121435139.mp4,38K,1080,1920,30.0,15.1,5856,h264,aac,-14.0,2,1,4.3 10.8,4.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+65,065_2313323392795557.mp4,69K,1440,2560,30.0,20.3,15166,h264,aac,-14.1,3,2,7.0 2.5 10.8,7.03 9.50,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+66,066_1133233165716182.mp4,10K,1080,1920,30.0,15.14,7027,h264,aac,-14.1,4,3,5.4 5.5 0.8 2.9,5.43 5.47 5.90 11.40 12.23 12.27,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+67,067_29283734204590228.mp4,64K,1080,1920,30.0,19.13,6555,h264,aac,-14.1,2,1,4.5 14.7,4.47,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+68,068_1809511940360288.mp4,61K,1080,1920,30.0,20.4,6471,h264,aac,-14.1,4,3,6.8 6.8 5.8 0.7,6.77 7.07 13.90 19.67,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+69,069_972543265897220.mp4,13K,1440,2560,30.0,19.44,28015,h264,aac,-14.1,4,3,10.8 1.7 2.8 3.8,10.80 12.47 12.63 12.80 15.63,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+70,070_1666058701803415.mp4,25K,1080,1920,30.0,20.0,7533,h264,aac,-14.1,1,0,20.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+71,071_1676647640712191.mp4,34K,1080,1920,30.0,19.41,7907,h264,aac,-14.1,7,6,1.8 1.7 0.8 0.8 0.8 1.3 8.4,1.77 3.47 3.90 4.30 4.73 5.13 5.53 6.37 6.80 7.63 8.07 8.90 9.33 9.73 11.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+72,072_1123028323747628.mp4,25K,1080,1920,30.0,28.61,6755,h264,aac,-14.1,2,1,15.5 13.1,15.53,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+73,073_1571882304257333.mp4,45K,1080,1920,30.0,22.55,5455,h264,aac,-14.0,2,1,9.9 12.6,9.90,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+74,074_1091347830171027.mp4,11K,1080,1920,30.0,25.24,4014,h264,aac,-14.1,1,0,25.2,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+75,075_1088996137165852.mp4,"9,1K",1080,1920,30.0,22.55,6336,h264,aac,-14.0,2,1,9.9 12.6,9.90,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+76,076_1640376977865804.mp4,17K,1080,1920,30.0,27.9,5870,h264,aac,-14.1,2,2,14.0 13.6,0.23 14.27,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+77,077_1090634123891414.mp4,84K,1080,1920,30.0,19.67,7543,h264,aac,-14.1,2,1,6.5 13.2,6.47,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+78,078_1581146433752969.mp4,56K,1080,1920,30.0,24.98,6728,h264,aac,-14.1,1,0,25.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+79,079_1527408242764947.mp4,15K,1080,1920,30.0,27.77,9011,h264,aac,-14.1,4,3,13.8 0.6 1.8 11.1,13.80 14.00 14.20 14.83 16.63 16.67,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+80,080_28621312437526833.mp4,22K,1080,1920,30.0,19.94,6958,h264,aac,-14.1,1,0,19.9,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+81,081_1642691850984068.mp4,92K,1080,1920,30.0,27.67,9291,h264,aac,-14.1,2,1,13.2 13.6,13.20 13.63 14.07,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+82,082_4566367946975520.mp4,61K,1080,1920,30.0,20.7,5348,h264,aac,-14.0,1,1,20.2,20.20,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+83,083_4698112240408102.mp4,58K,1080,1920,30.0,28.23,7709,h264,aac,-14.1,3,2,23.2 4.3 0.7,23.23 27.53,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+84,084_1054383014248768.mp4,43K,1080,1920,30.0,32.16,7604,h264,aac,-14.1,2,1,4.0 28.2,4.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+85,085_2163516994227847.mp4,39K,1080,1920,30.0,22.5,7600,h264,aac,-14.1,2,3,8.8 12.9,0.10 0.13 8.97 21.83 21.93,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+86,086_1342178607812387.mp4,70K,1080,1920,30.0,26.67,6279,h264,aac,-14.0,2,1,13.8 12.5,13.83 14.17,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+87,087_1123940983624424.mp4,13K,720,1280,30.0,18.81,4370,h264,aac,-14.1,2,1,9.3 9.5,9.27,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+88,088_4247783485366601.mp4,57K,1080,1920,30.0,20.0,7125,h264,aac,-14.1,4,3,5.2 1.1 1.7 11.4,5.20 6.30 6.50 6.93 8.60,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+89,089_1597391515190433.mp4,52K,1080,1920,29.82,19.55,8210,h264,aac,-14.1,2,1,7.0 12.3,7.01 7.24,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+90,090_2177448949534279.mp4,34K,1080,1920,30.0,20.9,6491,h264,aac,-14.1,2,1,7.5 13.0,7.50 7.93,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+91,091_1391900259679248.mp4,57K,1080,1920,30.0,20.0,5850,h264,aac,-14.1,2,1,6.8 12.6,6.77 7.00 7.20 7.40,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+92,092_1419446110398062.mp4,62K,1080,1920,30.0,29.2,7300,h264,aac,-14.1,3,2,14.3 1.1 13.4,14.30 14.63 15.77,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+93,093_2676413786146720.mp4,22K,720,1280,30.0,19.71,4786,h264,aac,-14.1,2,1,10.0 9.7,10.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+94,094_1084538031163055.mp4,"8,4K",720,1280,30.0,18.1,4322,h264,aac,-14.1,1,0,18.1,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+95,095_1081356208022324.mp4,"5,5K",720,1280,30.0,18.41,4909,h264,aac,-14.1,2,1,13.0 5.4,12.97,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+96,096_1138478355176360.mp4,"4,6K",720,1280,24.0,18.09,4362,h264,aac,-14.1,2,1,9.0 9.1,9.00,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+97,097_1751446069519436.mp4,"3,8K",720,1280,24.0,17.12,3907,h264,aac,-14.1,2,1,9.3 7.8,9.33,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+98,098_1605497561047503.mp4,"4,5K",720,1280,24.0,10.0,3878,h264,aac,-16.2,1,0,10.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264
+99,099_221188957285147.mp4,"3,4K",576,1024,30.0,18.03,2355,h264,aac,-9.3,1,0,18.0,,major_brand=isom; minor_version=512; compatible_brands=isomiso2avc1mp41; encoder=Lavc63.1.102 libx264

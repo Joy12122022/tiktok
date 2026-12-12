@@ -1,0 +1,11 @@
+# Nội dung tải về / cắt từ kênh của người khác: không đăng công khai
+reference/**/*.mp4
+reference/**/*.jpg
+reference/**/*.png
+reference/**/*.wav
+reference/**/*.mp3
+reference/**/*.m4a
+reference/image.png
+refs/
+# Ảnh so sánh có cắt mặt từ video của kênh khác
+characters/so_sanh_*.jpg

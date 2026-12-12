@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bộ prompt thử nghiệm</title>
+<meta name="claude:search" content="Bộ prompt thử nghiệm để tạo hai nhân vật AI trong bối cảnh trường học Việt Nam, mỗi prompt có nút Copy và danh sách ảnh tham chiếu cần đính kèm theo thứ tự. Chọn công cụ Gemini, Grok hoặc Dreamina để xem hướng dẫn riêng, đánh dấu các bước đã làm và chấm điểm kết quả. Giao diện như một kịch bản chụp ảnh với các thẻ prompt và bảng điểm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday working tool, calm and clear
+   IDEA a photoshoot call sheet pinned on a Vietnamese school wall: yellow plaster, red tiled pillar, navy uniform trim
+   PICTURE the shoot strip itself: five steps as clickable frames that show progress, then the prompt cards
+   COLOUR white ground, navy ink, school-wall yellow band, tile red for the action (Copy)
+   TYPE Be Vietnam Pro 800 for titles, Be Vietnam Pro for text and prompts
+   LAYOUT laptop: title band, step strip, cards in one wide column with tips at right; phone: everything stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1330);--ink:light-dark(#17204a,#eef0f8);--soft:light-dark(#5a6284,#a9b0cf);--wall:light-dark(#f6dc83,#2a2a1c);--wallink:light-dark(#17204a,#f6dc83);--red:light-dark(#b4232c,#e5484f);--card:light-dark(#ffffff,#141b3d);--line:light-dark(#dfe2ec,#2a3260);--code:light-dark(#f4f5f9,#0a0f26);--ok:light-dark(#1f7a4d,#4cc38a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+header{background:var(--wall);color:var(--wallink);padding-block:28px 24px;border-bottom:6px solid var(--red)}
+h1{font-weight:800;font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;max-width:62ch}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;align-items:center}
+.tools span{font-weight:600;margin-right:4px}
+.seg{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--wallink);background:transparent;color:var(--wallink);cursor:pointer}
+.seg[aria-pressed=true]{background:var(--wallink);color:var(--wall)}
+.seg:focus-visible,.copy:focus-visible,.tab:focus-visible,input:focus-visible,.step:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:24px auto 8px}
+.step{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 12px 10px;min-height:96px;position:relative}
+.step b{font-size:15px;line-height:1.25}
+.step small{color:var(--soft);font-size:13px;line-height:1.35}
+.step.done{border-color:var(--ok)}
+.step.done::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--ok);font-weight:800}
+.prog{font-size:14px;color:var(--soft);margin:0 0 8px}
+main section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:20px;padding-block:28px;border-top:1px solid var(--line)}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.lead{margin:0 0 12px;color:var(--soft)}
+.att{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.att i{font-style:normal;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--wall);color:var(--wallink)}
+.box{background:var(--code);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar span{font-size:13px;color:var(--soft)}
+pre{margin:0;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "Be Vietnam Pro",system-ui,sans-serif}
+.copy{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:0;border-radius:10px;background:var(--red);color:#fff;cursor:pointer}
+.copy.ok{background:var(--ok)}
+.tabs{display:flex;gap:6px;margin:0 0 10px}
+.tab{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{border-color:var(--ink)}
+aside{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;align-self:start}
+aside h3{margin:0 0 6px;font-size:16px}
+aside ul{margin:0;padding-left:18px}
+aside li{margin:4px 0;font-size:15px}
+.chk{display:flex;align-items:center;gap:10px;margin-top:14px;font-weight:600;cursor:pointer;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--ok)}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-size:14px}
+td input{width:64px;font:16px "Be Vietnam Pro",sans-serif;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);text-align:right}
+tfoot td{font-weight:800}
+.scroll{overflow-x:auto}
+.wide{grid-template-columns:minmax(0,1fr)!important}
+footer{padding-block:24px 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:860px){main section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip .step:last-child{grid-column:1/-1}td input{width:52px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:no-preference){.copy{transition:background .2s}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <h1>Bộ prompt thử nghiệm bước 4</h1>
+  <p>Dựng lại một video kiểu #4: hai nhân vật riêng, trường học Việt Nam, nắng chiều. Chạy cùng bộ prompt trên từng công cụ rồi chấm điểm. Prompt viết bằng tiếng Anh vì model hiểu chính xác hơn.</p>
+  <div class="tools" role="group" aria-label="Chọn công cụ"><span>Đang thử trên:</span>
+   <button class="seg" data-tool="gemini" aria-pressed="true">Gemini</button>
+   <button class="seg" data-tool="grok" aria-pressed="false">Grok</button>
+   <button class="seg" data-tool="dreamina" aria-pressed="false">Dreamina</button>
+  </div>
+ </div>
+</header>
+
+<div class="wrap">
+ <nav class="strip" aria-label="Các bước">
+  <a class="step" href="#p1" data-s="p1"><b>1. Ảnh tham chiếu</b><small>Nhân vật A và B, làm 1 lần</small></a>
+  <a class="step" href="#p2" data-s="p2"><b>2. Ảnh gốc ngồi</b><small>Bậc thềm, nắng chiều</small></a>
+  <a class="step" href="#p3" data-s="p3"><b>3. Ảnh gốc đứng</b><small>Giữ nguyên, đổi tư thế</small></a>
+  <a class="step" href="#p4" data-s="p4"><b>4. Chuyển động</b><small>Lắc nhẹ, camera đứng yên</small></a>
+  <a class="step" href="#score" data-s="score"><b>5. Chấm điểm</b><small>So với #4 và #6</small></a>
+ </nav>
+ <p class="prog" id="prog"></p>
+</div>
+
+<main class="wrap">
+ <section id="p1">
+  <div>
+   <h2>1. Bộ ảnh tham chiếu nhân vật</h2>
+   <p class="lead">Mỗi nhân vật làm 1 lần. Chọn bộ đẹp nhất rồi lưu vào <b>characters/A/</b> và <b>characters/B/</b>. Từ bước 2 trở đi, lần tạo nào cũng đính kèm hai bộ ảnh này. <b>Đã chốt (08/12):</b> A = <b>characters/A_final.jpg</b> (v2), B = <b>characters/B_final.jpg</b> (v3). Các prompt bên dưới để dành khi cần làm lại.</p>
+   <div class="att"><i>Không cần ảnh ref, chỉ dán prompt</i></div>
+   <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-ch="A">A: búi, tinh nghịch</button>
+    <button class="tab" role="tab" aria-selected="false" data-ch="B">B: xõa, dịu dàng</button>
+   </div>
+   <div class="box"><div class="bar"><span id="p1lbl">Nhân vật A</span><button class="copy" data-for="p1txt">Copy prompt</button></div>
+<pre id="p1txt"></pre></div>
+<pre id="tplA" hidden>Photorealistic character reference sheet of one young Vietnamese woman, age 22, in the polished Douyin / Xiaohongshu beauty-influencer style.
+Square image, plain light-grey background, three views: a large front close-up portrait (head and shoulders), a three-quarter close-up, and a smaller full-body standing view.
+Face: slim V-line jaw with a small pointed chin, cheeks full only at the apples, high delicate nose bridge, big bright almond eyes with double eyelids and puffy aegyo-sal under the eyes, long curled lashes, brown circle contact lenses with a soft catchlight, small beauty mark under the left eye.
+Hair: glossy black hair in a high messy bun, see-through wispy bangs, long loose face-framing strands.
+Makeup: Douyin glam, luminous glass skin, fair porcelain tone, rosy blush high on the cheekbones and a touch on the nose tip, cherry-red gradient lips (deeper in the centre, blurred edges), thin brown eyeliner with a slight wing.
+Small silver hoop earrings, plain fitted white t-shirt, light jeans, white sneakers.
+Soft beauty-dish light with a gentle glow, light beauty retouch, crisp hair strands, looks 20 to 22 years old, the same identity in all three views.</pre>
+<pre id="tplB" hidden>Photorealistic character reference sheet of one young Vietnamese woman, age 22, in the polished Douyin / Xiaohongshu beauty-influencer style.
+Square image, plain light-grey background, three views: a large front close-up portrait (head and shoulders), a three-quarter close-up, and a smaller full-body standing view.
+Face: slim oval V-line face, small chin, high delicate nose bridge, big slightly upturned fox-like almond eyes with puffy aegyo-sal, long curled lashes, grey-brown circle contact lenses with a soft catchlight, cute dimples when she smiles.
+Hair: long glossy chestnut-brown hair past the chest, big airy loose waves, side part, soft face-framing layers.
+Makeup: Douyin glam, luminous glass skin, fair porcelain tone, soft pink blush high on the cheekbones, dusty-rose gradient lips, thin eyeliner with a slight wing.
+Small pearl teardrop earrings, plain fitted white t-shirt, light jeans, white sneakers.
+Soft beauty-dish light with a gentle glow, light beauty retouch, crisp hair strands, looks 20 to 22 years old, gentle sweet smile, the same identity in all three views.</pre>
+   <p class="lead" style="margin-top:16px">Muốn giữ bản v1 và chỉ nâng cấp mặt? Đính kèm sheet v1 (<b>characters/A/v1</b> hoặc <b>B/v1</b>) rồi dùng prompt này:</p>
+   <div class="box"><div class="bar"><span>Nâng cấp từ v1</span><button class="copy" data-for="p1fix">Copy prompt</button></div>
+<pre id="p1fix">Keep this woman's hairstyle, hair colour, earrings, outfit, beauty mark and the three-view layout exactly.
+Refine only her face into the polished Douyin beauty-influencer look: slimmer V-line jaw and small chin, bigger bright almond eyes with puffy aegyo-sal and long lashes, coloured circle contact lenses, luminous glass skin with fair porcelain tone, blush high on the cheekbones, gradient lips.
+She must stay recognisably the same person, look 20 to 22 years old, and keep the same face in all three views. Square image, higher detail.</pre></div>
+   <p class="lead" style="margin-top:16px">Đồng bộ B theo phong cách A v2 (A v2 đã đạt). Đính kèm: <b>1. characters/B/v2/B_v2b.jpg</b>, <b>2. characters/A/v2/A_v2.jpg</b>.</p>
+   <div class="box"><div class="bar"><span>B theo phong cách A</span><button class="copy" data-for="p1sync">Copy prompt</button></div>
+<pre id="p1sync">Image 1 is woman B: keep her long glossy chestnut waves, side part, pearl earrings, white t-shirt, jeans and the three-view layout.
+Image 2 is only a style reference for makeup, skin finish, lighting and level of retouch. Do not copy her face, hair or bangs.
+Make woman B look like the same age as image 2, about 20 to 21 years old: smaller and narrower face, slim V-line jaw and small chin, bigger bright fox-like almond eyes with puffy aegyo-sal and long lashes, grey-brown circle contact lenses, luminous glass skin, blush high on the cheekbones, dusty-rose gradient lips, cute dimples in her smile.
+She should look like a sweet, gentle older-sister type next to image 2, clearly a different person. Same face in all three views. Square image, full body view as large as the close-ups.</pre></div>
+   <label class="chk"><input type="checkbox" id="d-p1"> Đã có bộ ảnh tham chiếu cho cả A và B</label>
+  </div>
+  <aside><h3>Cách làm trên <span class="tn"></span></h3><ul class="tip" data-step="1"></ul></aside>
+ </section>
+
+ <section id="p2">
+  <div>
+   <h2>2. Ảnh gốc 1: ngồi trên bậc thềm</h2>
+   <p class="lead">Tạo 3–4 ảnh, chọn ảnh có mặt đẹp nhất và tay chân không lỗi.</p>
+   <p class="lead">Đính kèm <b>đúng thứ tự</b> dưới đây. Ảnh 3–5 nằm trong thư mục <b>refs/</b>, mặt và chữ đã được làm mờ. Ảnh 5 không bắt buộc.</p>
+   <div class="att"><i>1. characters/A_final.jpg</i><i>2. characters/B_final.jpg</i><i>3. refs/3_boi_canh_truong.jpg</i><i>4. refs/4_trang_phuc.jpg</i><i>5. refs/5_tu_the_ngoi.jpg</i></div>
+   <div class="box"><div class="bar"><span>Ảnh gốc ngồi</span><button class="copy" data-for="p2txt">Copy prompt</button></div>
+<pre id="p2txt">Image 1 is woman A (messy bun), image 2 is woman B (long chestnut waves): keep their faces, hair and makeup exactly.
+Image 3 is only a location reference, image 4 is only an outfit reference, image 5 is only a pose and framing reference. Ignore any people, faces or blurred areas in images 3 to 5.
+Candid smartphone photo, vertical 9:16.
+They sit side by side on the concrete steps of an old Vietnamese school building: pale yellow walls, a pillar covered in glossy red vertical tiles, white windows with iron bars, a bit of blue sky.
+Both wear a Vietnamese school-style uniform: white short-sleeve polo shirt with navy collar trim and a small embroidered school logo, navy track pants with two white side stripes, white sneakers.
+A leans toward B with a playful smile, B looks off to the side with a soft smile.
+Late-afternoon golden-hour sun from the left, warm light on their faces, long hard shadows on the wall.
+Shot slightly from above, natural phone-camera look, realistic skin with light beauty filter, no text, no watermark.</pre></div>
+   <p class="lead" style="margin-top:16px">Ảnh ra đúng người nhưng ánh sáng phẳng và tư thế cứng? Đính kèm ảnh gốc vừa chọn rồi sửa nhanh:</p>
+   <div class="box"><div class="bar"><span>Sửa ánh sáng + tư thế tự nhiên</span><button class="copy" data-for="p2fix">Copy prompt</button></div>
+<pre id="p2fix">Keep both women's faces, hair, makeup, outfits, the location and the camera angle exactly the same.
+Change only the lighting and the mood: warm late-afternoon golden-hour sun coming low from the left, warm light falling on their faces and the left side of their bodies, long hard shadows on the yellow wall and the steps, slightly warmer colours overall.
+Make it more candid: woman A leans her head toward woman B with a playful grin, woman B turns her face slightly toward A with a soft smile instead of both looking straight at the camera.
+Natural phone-photo look, no text, no watermark.</pre></div>
+   <label class="chk"><input type="checkbox" id="d-p2"> Đã chọn được ảnh gốc 1</label>
+  </div>
+  <aside><h3>Cách làm trên <span class="tn"></span></h3><ul class="tip" data-step="2"></ul></aside>
+ </section>
+
+ <section id="p3">
+  <div>
+   <h2>3. Ảnh gốc 2: đổi sang tư thế đứng</h2>
+   <p class="lead">Giữ nguyên người, đồ, cảnh, ánh sáng, chỉ đổi tư thế. Đây là bước kiểm tra khả năng giữ nhân vật của công cụ.</p>
+   <div class="att"><i>1. ảnh gốc 1 (bước 2)</i><i>2. characters/A_final.jpg</i><i>3. characters/B_final.jpg</i><i>4. refs/6_tu_the_dung.jpg (không bắt buộc)</i></div>
+   <div class="box"><div class="bar"><span>Ảnh gốc đứng</span><button class="copy" data-for="p3txt">Copy prompt</button></div>
+<pre id="p3txt">Image 1 is the first photo. Images 2 and 3 are women A and B. Image 4 is only a pose reference: ignore its blurred areas and its people.
+Keep both women, their faces, hair, makeup, outfits, the location and the golden-hour lighting exactly the same as in the first image.
+Only change the pose: now they stand next to the red tiled pillar, full body, vertical 9:16.
+A puts one hand on her hip and makes a cheeky pouting face at the camera, B rests her head lightly on A's shoulder and smiles.
+Same camera height, same phone-photo look, no text, no watermark.</pre></div>
+   <label class="chk"><input type="checkbox" id="d-p3"> Đã có ảnh gốc 2 giống ảnh gốc 1</label>
+  </div>
+  <aside><h3>Cách làm trên <span class="tn"></span></h3><ul class="tip" data-step="3"></ul></aside>
+ </section>
+
+ <section id="p4">
+  <div>
+   <h2>4. Cho ảnh chuyển động</h2>
+   <p class="lead">Làm cho từng ảnh gốc, tức 2 clip. Chỉ chuyển động nhẹ: đây là lý do kênh gốc giữ được mặt không trôi.</p>
+   <div class="att"><i>Khung đầu: ảnh gốc 1, rồi ảnh gốc 2</i></div>
+   <div class="box"><div class="bar"><span>Prompt chuyển động</span><button class="copy" data-for="p4txt">Copy prompt</button></div>
+<pre id="p4txt">Subtle, natural idle motion only. The two women sway gently, small head tilts, soft smiles and natural blinks, A gives a tiny playful pout, hair strands move slightly in a light breeze.
+Camera completely static, no zoom, no cuts. Keep faces, outfits and background identical to the first frame. No new people or objects.</pre></div>
+   <label class="chk"><input type="checkbox" id="d-p4"> Đã có 2 clip</label>
+  </div>
+  <aside><h3>Cách làm trên <span class="tn"></span></h3><ul class="tip" data-step="4"></ul></aside>
+ </section>
+
+ <section id="score" class="wide">
+  <div>
+   <h2>5. Chấm điểm 1–5</h2>
+   <p class="lead">So với khung hình mốc: #4 <b>analysis/004/c1_best.jpg</b> và #6 <b>analysis/006/c1_best.jpg</b>. Điểm được lưu trong trình duyệt này. Bấm Copy rồi dán cho Claude.</p>
+   <div class="scroll"><table id="tbl"><thead><tr><th>Tiêu chí</th><th>Gemini</th><th>Grok</th><th>Dreamina</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+   <div class="bar" style="border:0;padding-left:0"><span>Lưu ảnh và video vào <b>tests/&lt;công cụ&gt;/</b> để Claude cắt khung hình so sánh.</span><button class="copy" id="copyScore">Copy bảng điểm</button></div>
+  </div>
+ </section>
+</main>
+
+<footer class="wrap">Nhân vật A và B là bản nháp, cố ý khác Nâu Chảnh / Khổng Yên Quỳnh. Nhân vật là người trưởng thành, giữ nội dung trong sáng. Nguồn: docs/nauchanh_step4_testkit.md</footer>
+
+<script>
+{
+const TIPS={
+ gemini:{name:"Gemini",1:["Mở app Gemini, chọn tạo ảnh (Nano Banana 2; dùng Nano Banana Pro nếu có gói AI Pro).","Dán prompt, tạo 2–3 lần, giữ bộ ảnh mặt đẹp và ba góc giống nhau nhất."],2:["Đính kèm ảnh A và B trong cùng một tin nhắn rồi dán prompt.","Nếu mặt bị lệch, trả lời: \"giữ đúng mặt như ảnh tham chiếu\" rồi tạo lại."],3:["Tốt nhất làm trong cùng cuộc trò chuyện với ảnh gốc 1.","Nano Banana mạnh ở việc sửa ảnh, nên đây là bước nó dễ thắng."],4:["Dùng tạo video trong Gemini (Omni Flash hoặc Veo), tải ảnh gốc lên làm khung đầu.","Thử 5–8s, 720p là đủ."]},
+ grok:{name:"Grok",1:["Vào grok.com/imagine, chọn tạo ảnh (Imagine Image 2.0).","Grok 4.7 là chatbot, không cần dùng. Dùng thẳng Imagine."],2:["Đính kèm ảnh A và B (tối đa 5 ảnh tham chiếu).","Ghi lại nếu bị chặn hoặc từ chối prompt."],3:["Đính kèm ảnh gốc 1 + A + B (3 ảnh).","Để ý logo áo và nền có giữ nguyên không."],4:["Chọn chế độ First frame, tải ảnh gốc lên.","Thử luôn 10–15s: nếu mặt giữ được thì không cần làm chậm hay boomerang.","Clip 2 thử thêm chế độ Loop."]},
+ dreamina:{name:"Dreamina",1:["Dùng Seedream 5.0 trong Dreamina, tỉ lệ 3:4 hoặc 9:16.","Dùng credit miễn phí hằng ngày để thử trước."],2:["Tải ảnh A và B lên phần tham chiếu (Seedream nhận nhiều ảnh).","Seedream có sẵn mặt kiểu Douyin, chú ý xem có quá \"búp bê\" không."],3:["Dùng chế độ sửa ảnh với ảnh gốc 1 + A + B."],4:["Seedance image-to-video, 5s, 720p.","Kéo dài trong CapCut: làm chậm 0.75 lần hoặc nối đoạn phát ngược."]}
+};
+const CRIT=["Mặt đẹp kiểu Douyin (giống #6)","Trông như ảnh chụp thật (giống #4)","Ảnh gốc 1 và 2 giống người, đồ, cảnh","Chữ / logo trên áo hợp lý","Tay chân không lỗi","Mặt không trôi trong video","Chuyển động tự nhiên","Không bị chặn nội dung (5 = không lần nào)"];
+const TOOLS=["gemini","grok","dreamina"];
+const store={get(k,d){try{const v=localStorage.getItem("nc4-"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("nc4-"+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let tool=store.get("tool","gemini");
+const drawTips=()=>{
+ document.querySelectorAll(".seg").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tool===tool)));
+ document.querySelectorAll(".tn").forEach(e=>e.textContent=TIPS[tool].name);
+ document.querySelectorAll(".tip").forEach(u=>{u.innerHTML=TIPS[tool][u.dataset.step].map(t=>"<li>"+esc(t)+"</li>").join("")});
+};
+document.querySelectorAll(".seg").forEach(b=>b.addEventListener("click",()=>{tool=b.dataset.tool;store.set("tool",tool);drawTips()}));
+
+let ch=store.get("ch","A");
+const drawCh=()=>{
+ document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.ch===ch)));
+ document.getElementById("p1txt").textContent=document.getElementById("tpl"+ch).textContent;
+ document.getElementById("p1lbl").textContent="Nhân vật "+ch;
+};
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{ch=t.dataset.ch;store.set("ch",ch);drawCh()}));
+
+const flash=(btn,ok)=>{const old=btn.dataset.old||btn.textContent;btn.dataset.old=old;btn.textContent=ok?"Đã copy ✓":"Đã chọn sẵn, bấm Ctrl+C";btn.classList.toggle("ok",ok);setTimeout(()=>{btn.textContent=old;btn.classList.remove("ok")},1800)};
+const selectEl=el=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+const copyText=async(text,btn,el)=>{try{await navigator.clipboard.writeText(text);flash(btn,true)}catch(e){if(el)selectEl(el);flash(btn,false)}};
+document.querySelectorAll(".copy[data-for]").forEach(b=>b.addEventListener("click",()=>{const el=document.getElementById(b.dataset.for);copyText(el.textContent.trim(),b,el)}));
+
+const steps=["p1","p2","p3","p4"];
+const done=store.get("done",{});
+const drawProg=()=>{
+ steps.forEach(s=>document.querySelector('.step[data-s="'+s+'"]').classList.toggle("done",!!done[s]));
+ const sc=store.get("score",{});const filled=Object.values(sc).filter(v=>v!=="").length;
+ document.querySelector('.step[data-s="score"]').classList.toggle("done",filled>=CRIT.length);
+ const n=steps.filter(s=>done[s]).length;
+ document.getElementById("prog").textContent="Đã xong "+n+"/4 bước tạo, đã chấm "+filled+"/"+(CRIT.length*3)+" ô điểm.";
+};
+steps.forEach(s=>{const c=document.getElementById("d-"+s);c.checked=!!done[s];c.addEventListener("change",()=>{done[s]=c.checked;store.set("done",done);drawProg()})});
+
+const score=store.get("score",{});
+const tb=document.querySelector("#tbl tbody");
+tb.innerHTML=CRIT.map((c,i)=>"<tr><td>"+esc(c)+"</td>"+TOOLS.map(t=>'<td><input type="number" min="1" max="5" inputmode="numeric" id="s-'+i+"-"+t+'" aria-label="'+esc(c+" "+t)+'"></td>').join("")+"</tr>").join("");
+const drawTotal=()=>{
+ const tot=TOOLS.map(t=>CRIT.reduce((a,_,i)=>a+(Number(score[i+"-"+t])||0),0));
+ document.querySelector("#tbl tfoot").innerHTML="<tr><td>Tổng (tối đa "+CRIT.length*5+")</td>"+tot.map(v=>"<td>"+v+"</td>").join("")+"</tr>";
+};
+CRIT.forEach((_,i)=>TOOLS.forEach(t=>{const k=i+"-"+t,inp=document.getElementById("s-"+k);inp.value=score[k]??"";inp.addEventListener("input",()=>{let v=inp.value===""?"":Math.max(1,Math.min(5,Number(inp.value)||1));score[k]=v;store.set("score",score);drawTotal();drawProg()})}));
+document.getElementById("copyScore").addEventListener("click",e=>{
+ const row=(a)=>"| "+a.join(" | ")+" |";
+ const lines=[row(["Tiêu chí","Gemini","Grok","Dreamina"]),row(["---","---","---","---"])].concat(CRIT.map((c,i)=>row([c].concat(TOOLS.map(t=>String(score[i+"-"+t]??""))))));
+ copyText("Bảng điểm bước 4\n"+lines.join("\n"),e.currentTarget,null);
+});
+
+drawTips();drawCh();drawTotal();drawProg();
+}
+</script>
+</body>
+</html>
