@@ -1,0 +1,18 @@
+TASK: make a video from a CapCut web TEMPLATE with 3 photos, then export it. Only visit capcut.com pages (the template URL below and the capcut.com editor pages it opens). If CapCut asks to log in or to open the desktop/mobile app, stop and report. Never pay, never start a trial, never upgrade.
+TEMPLATE: {{URL}}
+PHOTOS (in this order, slot 1, 2, 3):
+ C:\Users\ad\Downloads\tiktok\{{P1}}
+ C:\Users\ad\Downloads\tiktok\{{P2}}
+ C:\Users\ad\Downloads\tiktok\{{P3}}
+
+1. Open the template URL, wait 8 s. Report the template name, number of clips and duration if shown. Click "Dùng mẫu" / "Use template" (if it offers web vs app, choose web / "trên web"). Wait up to 30 s for the template editor.
+2. BEFORE clicking any upload / "Thay thế" / "Tải lên" / slot button, run javascript (stops the Windows file dialog and keeps the file input):
+   if(!window.__oc){window.__oc=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){window.__fi=this;return;}return window.__oc.call(this)};HTMLInputElement.prototype.showPicker=function(){if(this.type==='file'){window.__fi=this;}};} 'patched'
+3. Click the upload / replace button for the media slots (no dialog opens because of step 2). Then run javascript:
+   var fi=window.__fi||document.querySelector('input[type=file]'); if(!fi){'NO INPUT'} else {fi.style.cssText='display:block;position:fixed;top:0;left:0;width:200px;height:40px;z-index:99999;opacity:1';fi.setAttribute('aria-label','claude upload input');if(!fi.isConnected)document.body.appendChild(fi);'multiple='+fi.multiple+' accept='+fi.accept}
+4. find "claude upload input" -> file_upload. If multiple is true, upload all 3 paths at once in order; otherwise upload P1, then repeat steps 3–4 for slot 2 (P2) and slot 3 (P3). Wait until each photo shows in its slot. If the editor needs a confirm ("Tiếp", "Xong", "Next"), click it.
+   If file_upload is rejected or photos never appear, report the exact message and stop.
+5. Let the preview render (wait 15 s). One small screenshot (scale 0.5) of the editor to confirm the 3 photos are used.
+6. Export: click "Xuất" / "Export" / "Tải xuống". Choose 1080p (or the highest free option), MP4. If export offers "không có hình mờ / without watermark" for free, choose it; if it requires paying, keep the free option. Download to the computer. Wait up to 3 min.
+7. Report the downloaded file name exactly (it goes to C:\Users\ad\Downloads unless Chrome asks).
+REPORT: ok/stuck at step N (exact message), template name and uses if shown, downloaded file name, video length and resolution if shown, whether a CapCut watermark/end card was added.
