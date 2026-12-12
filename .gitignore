@@ -9,3 +9,9 @@ reference/image.png
 refs/
 # Ảnh so sánh có cắt mặt từ video của kênh khác
 characters/so_sanh_*.jpg
+
+# Video xuất từ mẫu CapCut có nhạc bản quyền của mẫu
+tests/capcut/*.mp4
+
+# Python cache
+__pycache__/

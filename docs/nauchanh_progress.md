@@ -4,6 +4,8 @@ Cập nhật lần cuối: 2026-12-08
 
 **Mục tiêu:** đi thẳng tới một mẫu AI đẹp như video #6, nội dung kéo views như #4, mà không phải thử vòng vo như kênh gốc.
 
+> **Từ 12/12/2026, plan làm tiếp nằm ở [PLAN.md](PLAN.md)** Joy chốt hướng **chỉ dùng ảnh**: 2–3 ảnh Gemini → dựng CapCut → đăng FB Reels + TikTok, mục tiêu trước mắt là views và follow. Các bước video AI (Grok, Veo, Seedance) bên dưới tạm dừng.
+
 **Tài liệu liên quan:**
 - Plan tổng: [nauchanh_plan.md](nauchanh_plan.md)
 - Báo cáo bước 2: [nauchanh_step2.md](nauchanh_step2.md)
@@ -17,6 +19,7 @@ Cập nhật lần cuối: 2026-12-08
 | 2026-12-08 | Tạo **gương mặt và tên nhân vật riêng**. Chỉ học theo công thức, không sao chép mặt hay tên Nâu Chảnh / Khổng Yên Quỳnh |
 | 2026-12-08 | Hình đẹp như #6 + nội dung và độ thật như #4 (học đường Việt Nam, kiểu ảnh chụp điện thoại thật) |
 | 2026-12-08 | Định dạng: cặp đôi hai kiểu tóc tương phản (búi / xõa), watermark tên, hook "chị em" |
+| 2026-12-12 | Tên nhân vật: **A (búi) = Mỹ Linh, B (xõa) = Mỹ Duyên** |
 | 2026-12-08 | Tránh: nội dung gợi cảm, phong cách búp bê, video một mình không có câu chuyện. Nhân vật phải rõ là người trưởng thành (18+) |
 
 ## Các bước
