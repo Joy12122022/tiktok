@@ -2,12 +2,19 @@
 # Mỗi cảnh: nhóm, tên, bối cảnh (EN), trang phục (EN), ánh sáng (EN), 3 tư thế (EN): ảnh 1 toàn thân, ảnh 2 tương tác, ảnh 3 cận.
 
 CHAR = ("WOMAN A (black hair in a high messy bun, see-through wispy bangs, small beauty mark under the left eye, "
-        "cherry-red gradient lips, small silver hoop earrings) and WOMAN B (long dark-brown hair in big loose waves, "
-        "soft smile, dusty-rose lips, pearl drop earrings). Both are adult Vietnamese women about 22 years old.")
+        "bold cherry-red lipstick, small silver hoop earrings) and WOMAN B (long dark-brown hair in big loose waves, "
+        "soft smile, deep red lipstick, pearl drop earrings). Both are adult Vietnamese women about 22 years old.")
+
+# Tính cách (Joy 13/12): Linh (A) vui vẻ, dễ thương; Duyên (B) lạnh lùng, sang chảnh. Ghép vào MỌI prompt, ưu tiên hơn tư thế.
+MOOD = ("Personalities and expressions (these override any smile or laugh mentioned in the pose): WOMAN A is the cheerful, "
+        "cute one: bright open smile or playful face (wink, pout, puffed cheeks, peace sign), lively body language, looks "
+        "warm and bubbly. WOMAN B is the cool, elegant, aloof one: calm composed face, at most a faint confident half-smile "
+        "or a subtle smirk, chin slightly raised, relaxed eyelids, poised straight posture, graceful hands, looks classy "
+        "and a little distant; she never laughs or grins widely. The contrast between the two moods must be clear.")
 
 STYLE = ("Candid smartphone photo, vertical 9:16 portrait. Natural phone-camera look, realistic skin with a light beauty "
-         "filter, gentle film grain. Modest, wholesome, non-revealing. Leave the bottom 10 percent of the frame as plain "
-         "ground. No text, no watermark, no logo.")
+         "filter, gentle film grain. Tasteful and non-sexual, relaxed natural poses, no focus on the chest. Correct anatomy and furniture; "
+         "bodies continue naturally to the frame edges, no cut-off or empty band. No text, no watermark, no logo.")
 
 GOLDEN = "Late-afternoon golden-hour sun from the left, warm light on their faces, long soft shadows."
 
@@ -16,8 +23,10 @@ SOMI = ("both wearing a Vietnamese school-style uniform: crisp white short-sleev
         "badge on the chest, knee-length navy pleated skirt, white socks and white sneakers")
 DOAN = ("both wearing the light-blue Vietnamese youth union short-sleeve shirt with a small round union badge on the "
         "chest, navy trousers, white sneakers")
-THEDUC = ("both wearing a Vietnamese school PE uniform: white polo shirt with navy collar trim, navy track pants with two "
-          "white side stripes, white sneakers")
+THEDUC = ("both wearing a Vietnamese school PE uniform (Joy 13/12 likes this look): light sky-blue short-sleeve polo shirt "
+          "with a navy V-collar, navy sleeve cuffs with two thin white stripes and a small school badge, black track pants "
+          "with two white side stripes, white sneakers. Makeup for this look: bold DEEP RED lipstick, a little darker "
+          "than usual, on both women")
 
 SCENES = [
     # nhóm, tên, bối cảnh, trang phục, ánh sáng, [tư thế 1, 2, 3]
@@ -145,7 +154,28 @@ SCENES = [
      ["They stand under the peach blossom branches holding red lucky envelopes, smiling at the camera, full body.",
       "WOMAN B smells a blossom branch, WOMAN A teasingly holds a red envelope out of her reach.",
       "Close-up: both faces framed by peach blossoms, WOMAN A winks, WOMAN B smiles."]),
+    ("Đi chơi", "Cà phê cuối tuần",
+     "a stylish Saigon street-side cafe on a sunny weekend morning: cream facade, green awning, small round marble tables, rattan chairs, potted plants, a quiet tree-lined street behind",
+     "in trendy Gen Z weekend outfits like young Vietnamese women wear to cafes with friends today, matching their personalities: WOMAN A (cute) in a white smocked strapless tube top with tiny pink flowers, a light-denim high-waisted mini skirt, white chunky sneakers, a pastel-pink mini shoulder bag and a white claw clip with a small bow; WOMAN B (chic) in a black fitted strapless top, high-waisted cream wide-leg tailored trousers, black pointed mules, oval sunglasses, a black mini top-handle bag and delicate gold jewelry",
+     "Bright soft morning sunlight with gentle shadows from the trees.",
+     ["Full body: they walk side by side toward the cafe on the sidewalk; WOMAN A swings her tote and waves at the camera, WOMAN B walks a step ahead holding her handbag, looking past the camera coolly.",
+      "At the marble table: WOMAN A holds up her iced latte with a peace sign and a big grin, WOMAN B sits cross-legged with her coffee cup, glancing sideways at WOMAN A with a faint unimpressed half-smile.",
+      "Close-up from the waist up: WOMAN A leans her cheek on WOMAN B's shoulder making a cute pout, WOMAN B keeps a composed elegant face looking straight at the camera, sunglasses pushed up on her head."]),
+    ("Đi chơi", "Cà phê váy trắng đôi",
+     "an outdoor cafe terrace in a modern Saigon city plaza with green hedges, a lawn, a red-brick walkway and city buildings behind",
+     "in matching trendy outfits: white strapless twist-front mini dresses, thin delicate gold necklaces, small black quilted shoulder bags with no logo; WOMAN B (chic) wears a plain beige baseball cap with no logo, WOMAN A (cute) has a big beige satin bow on her bun",
+     "Soft bright overcast daylight.",
+     ["They sit close at a round marble table; WOMAN B holds a glass of iced orange tea toward the camera, WOMAN A leans her head on WOMAN B's shoulder with eyes closed and a sweet smile.",
+      "Full body on the red-brick walkway: WOMAN B walks ahead adjusting her cap, cool and composed, not smiling; WOMAN A hooks her arm and laughs, swinging her bag.",
+      "Close-up selfie from the chest up taken by WOMAN A with her phone at arm's length: WOMAN A makes a finger heart and a bright cute smile, WOMAN B rests her chin on her own hand with a faint cool half-smile."]),
+    ("Trường học", "Giờ thể dục trong lớp",
+     "an empty Vietnamese classroom before PE class: cream walls, ceiling fans, rows of wooden desks and benches, soft daylight from side windows",
+     THEDUC + ". WOMAN A adds a black bow scrunchie to her messy bun",
+     "Soft natural indoor daylight, slightly moody tones.",
+     ["Both sit side by side on a wooden desk, knees together: WOMAN A runs one hand through her hair and looks at the camera with a playful wink; WOMAN B rests a finger on her chin, cool and composed, a faint half-smile.",
+      "Both sit on the desk and press both hands to their cheeks: WOMAN A puffs her cheeks into a big cute pout, WOMAN B makes a small reluctant pout with a cool side glance, as if forced to join.",
+      "Close-up from the waist up: WOMAN A leans toward WOMAN B and pokes her cheek with a big grin; WOMAN B keeps a calm elegant face looking straight at the camera, deep red lips clearly visible."]),
 ]
 
 # Thứ tự đăng gợi ý (số cảnh), xen kẽ nhóm; Noel quanh 24/12, Tết vào tháng 1–2.
-ORDER = [1, 7, 14, 2, 8, 19, 3, 10, 16, 6, 9, 13, 4, 11, 15, 5, 12, 17, 18, 20]
+ORDER = [1, 7, 14, 2, 8, 19, 3, 10, 21, 16, 6, 9, 13, 4, 11, 15, 5, 12, 17, 18, 20]

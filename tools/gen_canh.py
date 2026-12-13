@@ -11,7 +11,7 @@ Chạy Gemini (từ docs/scripts/chrome của repo tiktok):
 import os, sys
 sys.stdout.reconfigure(encoding="utf-8")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from canh_data import CHAR, STYLE, SCENES, ORDER
+from canh_data import CHAR, STYLE, MOOD, SCENES, ORDER
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -20,7 +20,7 @@ def p1(s):
     grp, name, place, outfit, light, poses = s
     return (f"Tạo hình ảnh. The reference image shows two different women: {CHAR} Keep both faces, hair, makeup and "
             f"earrings exactly as in the reference, two separate people, do not merge them. Ignore the white t-shirts and "
-            f"jeans in the reference. {STYLE} WOMAN A and WOMAN B are {outfit}. Location: {place}. {poses[0]} {light}")
+            f"jeans in the reference. {STYLE} WOMAN A and WOMAN B are {outfit}. Location: {place}. {poses[0]} {MOOD} {light}")
 
 
 def p23(s, k):
@@ -28,7 +28,7 @@ def p23(s, k):
     return (f"Tạo hình ảnh. The reference image is the first photo of two women: WOMAN A has a black messy bun and silver "
             f"hoop earrings, WOMAN B has long dark-brown waves and pearl earrings. Keep both women, their faces, hair, "
             f"makeup, earrings, outfits, the location and the lighting exactly the same as in the reference. Only change "
-            f"the pose and framing: {poses[k]} {STYLE}")
+            f"the pose and framing: {poses[k]} {MOOD} {STYLE}")
 
 
 def write_md():

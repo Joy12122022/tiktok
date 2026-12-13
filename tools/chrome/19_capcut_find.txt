@@ -1,0 +1,9 @@
+TASK: check which CapCut web templates in the list below really work with 3 photos. Only visit the capcut.com URLs listed and the capcut.com editor pages they open. Do NOT upload anything, do NOT export, never pay or log in.
+TEMPLATES (check in this order):
+{{URLS}}
+For each URL:
+1. Open it, wait 8 s. Read: title, number of clips, duration, uses, aspect ratio, and whether there is a "Dùng mẫu này" / "Use template" button (or a message that it cannot be used / not available in your region).
+2. If it has exactly 3 clips, 9:16 and the button: click "Dùng mẫu này" once and wait up to 3 minutes for the editor to show numbered clip slots 1, 2, 3 (click "Làm mới" once if "Lỗi máy chủ" appears). Slots appear = WORKS.
+3. Close the editor tab (if a "Leave site?" dialog blocks closing, leave it and continue).
+Stop early once {{N}} templates are WORKS.
+REPORT one line per template: id, title, clips, duration, uses, WORKS / FAILS (reason).

@@ -15,3 +15,7 @@ tests/capcut/*.mp4
 
 # Python cache
 __pycache__/
+
+# Video bài đăng (có nhạc bản quyền của mẫu CapCut) và ảnh Gemini gốc 8–10 MB (đã có bản _cc.jpg)
+bai/**/*.mp4
+bai/**/img/*.png

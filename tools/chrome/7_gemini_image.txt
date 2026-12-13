@@ -1,0 +1,19 @@
+TASK: make {{N}} Gemini images, one per tab, run in parallel. Only https://gemini.google.com/u/3/app (account tuyenle410 / Tuyền Lê; if another account shows, stop and report). Never use qcanh97.
+Reference image: {{REF}} (if "none", attach nothing).
+ATTACH A FILE IN GEMINI (no Windows dialog, no local server). File: C:\Users\ad\Downloads\tiktok\{{REF}}
+ 1. In the Gemini tab run javascript (stops the Windows file dialog and keeps the file input):
+    if(!window.__oc){window.__oc=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){window.__fi=this;return;}return window.__oc.call(this)};HTMLInputElement.prototype.showPicker=function(){if(this.type==='file'){window.__fi=this;}};} 'patched'
+ 2. Click the "+" next to the prompt box, then "Tải tệp lên" (no dialog will open because of step 1).
+ 3. Run javascript: var fi=window.__fi||document.querySelector('input[type=file]'); if(!fi){'NO INPUT'} else {fi.style.cssText='display:block;position:fixed;top:0;left:0;width:200px;height:40px;z-index:99999;opacity:1';fi.setAttribute('aria-label','claude upload input');if(!fi.isConnected)document.body.appendChild(fi);'ok'}
+ 4. find "claude upload input" -> file_upload with the absolute path above. Wait 4 s; a thumbnail must appear above the prompt (remove duplicates with x).
+ If file_upload is rejected or no thumbnail appears, report the exact error and stop that tab.
+
+For each tab k: open https://gemini.google.com/u/3/app , wait 8 s. Start a NEW chat. If the "+" / tools menu has "Tạo hình ảnh" (or "Hình ảnh"), choose it; otherwise just begin the prompt with "Tạo hình ảnh:".
+ If REF is not none, attach it with the ATTACH steps above.
+ -> type prompt k exactly -> Enter. Poll every 15 s up to 3 min until a generated image appears. If refused or "quá nhiều yêu cầu", report the exact message (retry once in a new chat).
+Download each (the file NAME matters). Wait until generation is finished (no spinner / stop button, image shown sharp). Then run javascript that picks ONLY images inside the LAST model response (not the user prompt, where the reference photo also appears at full size):
+ var rs=document.querySelectorAll('model-response'); var last=rs[rs.length-1]; var im=last?[...last.querySelectorAll('img')].filter(i=>i.naturalWidth>=1024).sort((a,b)=>b.naturalWidth*b.naturalHeight-a.naturalWidth*a.naturalHeight)[0]:null; im?(im.naturalWidth+'x'+im.naturalHeight+' '+im.src.slice(0,60)):'NONE'
+ If NONE or width < 1024, wait 15 s and retry (up to 2 min). If <model-response> does not exist, use the last response container instead, and never take an image that is inside the user's message bubble.
+ Then draw THAT image on a canvas at natural size and download it ONCE with a.download='{{OUT}}<k>.png'. Download each file only once (no preview, no re-download). Only if the canvas is blocked, use the response's download button and report the default file name.
+{{PROMPTS}}
+REPORT per tab: ok/refused, file name saved, image size, one line on what it shows.

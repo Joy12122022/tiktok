@@ -26,7 +26,7 @@ Dựa trên phân tích 5 kênh: [nauchanh_step2.md](nauchanh_step2.md), [maianh
 | Dựng | Mỗi ảnh 5–6 s, zoom chậm 100→110% (đẩy logo Gemini ra khung). Mở mờ dần, cắt theo nhịp, 1 lần chuyển đen trắng hoặc chia 4 ô, kết sepia | honoka, nauchanh |
 | Chữ | Watermark 2 tên góc trên trái. **Hook** 0–3 s giữa màn hình. Sau đó **lời bài hát Việt** chạy theo nhạc. Tất cả trong y 160–1420, x < 940 | nauchanh, honoka |
 | Nhạc | Nhạc Việt đang trend trên Reels/TikTok, gắn trong app | honoka |
-| Caption | 1 câu hỏi kéo bình luận ("Chọn cô nào nè?") + "Ảnh tạo bằng AI" + 3–4 hashtag. Bật nhãn AI | nauchanh |
+| Caption | 1 câu hỏi kéo bình luận ("Chọn cô nào nè?") + 3–4 hashtag. Bật nhãn AI | nauchanh |
 
 Kiểu edit theo trend CapCut (beat giật / dreamy lời Việt / ngày ấy vs bây giờ): xem [TREND_CAPCUT.md](TREND_CAPCUT.md).
 
@@ -41,6 +41,8 @@ Kiểu edit theo trend CapCut (beat giật / dreamy lời Việt / ngày ấy vs
 ## Việc cần chuẩn bị
 
 1. ✅ Tên nhân vật (Joy chốt 12/12): **A (búi) = Mỹ Linh**, **B (xõa) = Mỹ Duyên**. Watermark: `Mỹ Linh` / `Mỹ Duyên`.
+   - ✅ Tính cách (Joy 13/12): **Linh vui vẻ, dễ thương** (cười tươi, nháy mắt, chu môi, giơ tay chữ V); **Duyên lạnh lùng, sang chảnh** (mặt điềm tĩnh, cười nửa miệng, cằm hơi nâng, dáng thẳng, không cười to). Ghép vào mọi prompt qua `MOOD` trong `tools/canh_data.py`. Hook và caption nên khai thác sự đối lập này.
+   - ✅ Trang phục đi chơi (Joy 13/12): theo kiểu Gen Z bây giờ, không mặc đồ "già" (cardigan, váy midi, váy linen dài). Thỉnh thoảng có áo/đầm cúp ngực khi đi cà phê. Nhân vật luôn là người lớn ~22 tuổi; ảnh không gợi dục, không tập trung vào ngực. Đồ học sinh chỉ dùng cho cảnh trường học.
 2. ✅ [CANH.md](CANH.md): 20 cảnh có prompt dán sẵn (sinh từ `tools/canh_data.py`).
 3. ✅ [HOOK.md](HOOK.md): 50 câu hook chị em.
 4. Template CapCut từ bài 1 (Joy).

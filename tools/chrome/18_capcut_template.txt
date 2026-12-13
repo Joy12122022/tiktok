@@ -5,7 +5,7 @@ PHOTOS (in this order, slot 1, 2, 3):
  C:\Users\ad\Downloads\tiktok\{{P2}}
  C:\Users\ad\Downloads\tiktok\{{P3}}
 
-1. Open the template URL, wait 8 s. Report the template name, number of clips and duration if shown. Click "Dùng mẫu" / "Use template" (if it offers web vs app, choose web / "trên web"). Wait up to 30 s for the template editor.
+1. Open the template URL, wait 8 s. Report the template name, number of clips and duration if shown. Click "Dùng mẫu" / "Use template" (if it offers web vs app, choose web / "trên web"). Wait for the template editor: it is SLOW (can take 2–4 min). If a "Lỗi máy chủ" dialog appears, click "Làm mới" once, then keep waiting: take a screenshot every 20 s for up to 4 minutes until the numbered clip slots (1, 2, 3 with durations) show under the preview and "Thay thế hàng loạt" is visible. A spinning "Đang tải…" side panel is normal; do not give up while waiting. Only stop if after 4 minutes there are still no clip slots.
 2. BEFORE clicking any upload / "Thay thế" / "Tải lên" / slot button, run javascript (stops the Windows file dialog and keeps the file input):
    if(!window.__oc){window.__oc=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){window.__fi=this;return;}return window.__oc.call(this)};HTMLInputElement.prototype.showPicker=function(){if(this.type==='file'){window.__fi=this;}};} 'patched'
 3. Click the upload / replace button for the media slots (no dialog opens because of step 2). Then run javascript:
